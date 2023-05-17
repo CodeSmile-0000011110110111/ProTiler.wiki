@@ -5,7 +5,7 @@ It's a 3D streaming tilemap editor and optimized backend for Unity.
 
 # Just why the heck would I be interested?
 
-You will be, if you ever tried to make 3D tile worlds using Unity's 2D tilemap tools. Or possibly even when you made your own.
+If you ever tried to make 3D tile worlds using Unity's 2D tilemap tools, or possibly worse - without them - you *should* be interested.
 
 1. ProTiler will reduce memory and disk storage for a tilemap world by a factor of (roughly) 100. Where a Unity 2D Tilemap of the same size sees a Unity scene file grow to 1 GB, ProTiler will save its data to about 10 MB. 
 2. Editing and runtime performance are top speed: whereas Unity comes to a crawl as soon as you go over a few tens of thousand of tiles, ProTiler can comfortably work with maps in the millions of tiles - and that's BEFORE I did any (Burst, Jobs) optimizations!
@@ -13,7 +13,7 @@ You will be, if you ever tried to make 3D tile worlds using Unity's 2D tilemap t
 
 I've worked on tilemap games and tools since the late 1980's. I know what I'm doing, and I have a few innovative ideas up my sleeve. :)
 
-## ProTiler Status (May 2023)
+# ProTiler Status (May 2023)
 Work in progress. Pre-PreAlpha :)
 - Working on the 4th and final iteration - 100% test coverage
 - Before that were: one proof of concept, two prototype implementations, and a move in April 2023 ...
@@ -21,7 +21,7 @@ Work in progress. Pre-PreAlpha :)
 
 ETA: current plan is to release the 'early access' version in summer 2023 and start selling it near the end of 2023.
 
-## Demos, Documentation & Planning
+# Demos, Documentation & Planning
 There's not much here yet but in the meantime I have a couple documents online if you want to peek inside my brain (goals, strategies, architecture, etc):
 
 * ['Playable' Pre-Alpha WebGL Prototype (Unity Play)](https://play.unity.com/mg/other/protiler-prealpha-230323-runtime-demo)
