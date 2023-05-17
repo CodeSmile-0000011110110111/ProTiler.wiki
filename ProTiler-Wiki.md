@@ -5,7 +5,7 @@ It's a 3D streaming tilemap editor and optimized backend for Unity.
 
 # Just why the heck would I be interested?
 
-If you ever tried to make 3D tile worlds using Unity's 2D tilemap tools, or possibly worse - without them - you *should* be interested.
+If you ever made 3D tile worlds using Unity's 2D tilemap tools, or possibly worse - without them - you *should* be interested.
 
 1. ProTiler will reduce memory and disk storage for a tilemap world by a factor of (roughly) 100. Where a Unity 2D Tilemap of the same size sees a Unity scene file grow to 1 GB, ProTiler will save its data to about 10 MB. 
 2. Editing and runtime performance are top speed: whereas Unity comes to a crawl as soon as you go over a few tens of thousand of tiles, ProTiler can comfortably work with maps in the millions of tiles - and that's BEFORE I did any (Burst, Jobs) optimizations!
