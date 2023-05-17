@@ -1,6 +1,6 @@
 # What the heck is ProTiler?
 
-It's a 3D streaming tilemap editor and optimized backend.
+It's a 3D streaming tilemap editor and optimized backend for Unity.
 
 # Just why the heck would I be interested?
 
