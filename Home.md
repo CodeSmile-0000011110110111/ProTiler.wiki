@@ -15,7 +15,7 @@ If you ever made 3D tile worlds using Unity's 2D tilemap tools, or possibly wors
 
 I've worked on tilemap games and tools since the late 1980's. I should know what I'm doing and I have a few innovative ideas up my sleeve. :)
 
-Of course, while generating tile maps comes natural, this is NOT the primary focus of ProTiler. Instead, I want you to be able to actually DESIGN large worlds with ease, and then let ProTiler help you fill in the details. That's the opposite workflow of most other tile-based assets, where you generate a map in seconds, throw them away by the dozen, then spend a buttload of time detailing the ones that do work.
+Of course, while generating tile maps comes natural, this is NOT the primary focus of ProTiler. Instead, I want you to be able to actually DESIGN large worlds with ease, and then let ProTiler help you fill in the details. That's the opposite workflow of most other tile-based assets, where you generate a map in seconds, throw them away by the dozen, then spend a buttload of time detailing the ones that do work only to find out that the target system can't render it at 60 fps.
 
 # ProTiler Status (May 2023)
 Work in progress. Pre-PreAlpha :)
