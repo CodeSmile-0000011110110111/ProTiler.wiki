@@ -32,7 +32,7 @@ Then start selling it near the end of 2023.
 
 # ProTiler Requirements
 
-ProTiler will require Unity 2021.2.0f1 as a minimum. This is due to Unity's Overlay GUI and UIKit features, as well as C# 9 support. 
+ProTiler will require Unity 2021.2.0f1 as a minimum. This is due to Unity's Overlay GUI and UIKit features, and C# 9 support. 
 
 I don't think there is merit in supporting earlier versions with additional effort since by 2024 any Unity 2020 versions are going to be rather outdated (and not supported anymore). I'd rather spend my time on features. Also, I don't want to litter my codebase with #if UNITY_VERSION_SUCH_AND_SUCH_OR_EARLIER at this point already.
 
