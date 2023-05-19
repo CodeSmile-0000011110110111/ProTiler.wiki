@@ -29,7 +29,7 @@ ETA: current plan is to release the 'early access' version in summer 2023 and st
 There's not much here yet but in the meantime I have a couple documents online if you want to peek inside my brain (goals, strategies, architecture, etc):
 
 * ['Playable' Pre-Alpha WebGL Prototype (Unity Play)](https://play.unity.com/mg/other/protiler-prealpha-230323-runtime-demo)
-* [ProTiler Unity Forum Thread](https://forum.unity.com/threads/protiler-the-streaming-3d-tileworld-editor-for-unity.1416084/)
+* [ProTiler Thread (Unity Forum)](https://forum.unity.com/threads/protiler-the-streaming-3d-tileworld-editor-for-unity.1416084/)
 * [Task Tracking (PivotalTracker)](https://www.pivotaltracker.com/n/projects/2634552)
 * [My Development (Prime) Directive (Google Doc)](https://docs.google.com/document/d/1rnCzAnZY1pM5LeDutPAhogcQ1I2Op85UBgnQZa-yZTs/edit#heading=h.8y2djapk9c3h)
 * [Tech Design (Google Doc)](https://docs.google.com/document/d/1xsVpP22U267LzfboboTJixKiIvkxlDASg8hYrjYBsTo/edit#heading=h.k2azw1qvfql0)
