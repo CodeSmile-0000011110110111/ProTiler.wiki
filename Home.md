@@ -20,10 +20,10 @@ Of course, while generating tile maps comes natural, this is NOT the primary foc
 # ProTiler Status
 
 ## History
-May 2023: Pre-PreAlpha. Achieved 100% test coverage. Monitoring tech debt with [NDepend](https://www.ndepend.com/).
-Apr 2023: Architectural & Code Design choices, [GameCI with GitHub Actions](https://github.com/CodeSmile-0000011110110111/ProTiler/actions)
-Mar 2023: ['Playable' WebGL Prototype](https://play.unity.com/mg/other/protiler-prealpha-230323-runtime-demo)
-Feb 2023: Proof of Concept
+* May 2023: Pre-PreAlpha. Achieved 100% test coverage. Monitoring tech debt with [NDepend](https://www.ndepend.com/).
+* Apr 2023: Architectural & Code Design choices, [GameCI with GitHub Actions](https://github.com/CodeSmile-0000011110110111/ProTiler/actions)
+* Mar 2023: ['Playable' WebGL Prototype](https://play.unity.com/mg/other/protiler-prealpha-230323-runtime-demo)
+* Feb 2023: Proof of Concept
 
 The two years before ProTiler, I worked on a ton of tools, concepts, prototypes with modern Unity tech in an attempt of coming up with the one tool I was confident that a) I'd still be happy working on it years from now and b) it would fill a niche on the Asset Store.
 
