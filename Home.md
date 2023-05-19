@@ -5,7 +5,7 @@ It's a 3D streaming tilemap editor and optimized backend for Unity.
 Pre-PreAlpha Screenshot:
 ![ProTiler Pre-PreAlpha](https://forum.unity.com/attachments/screenshot-2023-03-22-175736-png.1217229/)
 
-# Just why the heck would I be interested?
+## Just why the heck would I be interested?
 
 If you ever made 3D tile worlds using Unity's 2D tilemap tools, or possibly worse - without them - you *should* be interested.
 
@@ -18,6 +18,8 @@ I've worked on tilemap games and tools since the late 1980's. I should know what
 Of course, while generating tile maps comes natural, this is NOT the primary focus of ProTiler. Instead, I want you to be able to actually DESIGN large worlds with ease, and then let ProTiler help you fill in the details. That's the opposite workflow of most other tile-based assets, where you generate a map in seconds, throw them away by the dozen, then spend a buttload of time detailing the ones that do work only to find out that the target system can't render it at 60 fps.
 
 # ProTiler Status
+
+## Project History
 May 2023: Pre-PreAlpha. Achieved 100% test coverage. Monitoring tech debt with [NDepend](https://www.ndepend.com/).
 Apr 2023: Architectural & Code Design choices, [GameCI with GitHub Actions](https://github.com/CodeSmile-0000011110110111/ProTiler/actions)
 Mar 2023: ['Playable' WebGL Prototype](https://play.unity.com/mg/other/protiler-prealpha-230323-runtime-demo)
@@ -25,12 +27,12 @@ Feb 2023: Proof of Concept
 
 The two years before ProTiler, I worked on a ton of tools, concepts, prototypes with modern Unity tech in an attempt of coming up with the one tool I was confident that a) I'd still be happy working on it years from now and b) it would fill a niche on the Asset Store.
 
-# ProTiler ETA
+## ProTiler ETA
 
 Plan is to release a 'early access' version in summer 2023 on the store for free. 
 Then start selling it near the end of 2023.
 
-# ProTiler Requirements
+## ProTiler Requirements
 
 ProTiler will require Unity 2021.2.0f1 as a minimum. This is due to Unity's Overlay GUI and UIKit features, and C# 9 support. 
 
