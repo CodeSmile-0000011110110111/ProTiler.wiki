@@ -19,9 +19,10 @@ Of course, while generating tile maps comes natural, this is NOT the primary foc
 
 # ProTiler Status (May 2023)
 Work in progress. Pre-PreAlpha :)
+
 - Working on the 4th and final iteration - 100% test coverage
-- Before that were: one proof of concept, two prototype implementations, and a move in April 2023 ...
-- The two years before ProTiler, I worked on a ton of tools, concepts, prototypes with modern Unity tech in an attempt of coming up with the one tool I was confident that a) I'd still be happy working on it years from now and b) it would sell.
+- Before that were - since February 2023 - a proof of concept work, a prototype demo, an early implementation being overhauled now, and a move in April 2023 ...
+- The two years before ProTiler, I worked on a ton of tools, concepts, prototypes with modern Unity tech in an attempt of coming up with the one tool I was confident that a) I'd still be happy working on it years from now and b) it would fill a niche on the Asset Store.
 
 ETA: current plan is to release the 'early access' version in summer 2023 and start selling it near the end of 2023.
 
