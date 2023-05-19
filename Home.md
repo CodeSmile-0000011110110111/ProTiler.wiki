@@ -17,14 +17,26 @@ I've worked on tilemap games and tools since the late 1980's. I should know what
 
 Of course, while generating tile maps comes natural, this is NOT the primary focus of ProTiler. Instead, I want you to be able to actually DESIGN large worlds with ease, and then let ProTiler help you fill in the details. That's the opposite workflow of most other tile-based assets, where you generate a map in seconds, throw them away by the dozen, then spend a buttload of time detailing the ones that do work only to find out that the target system can't render it at 60 fps.
 
-# ProTiler Status (May 2023)
-Work in progress. Pre-PreAlpha :)
+# ProTiler Status
+May 2023: Pre-PreAlpha. Achieved 100% test coverage. Monitoring tech debt with [NDepend](https://www.ndepend.com/).
+Apr 2023: Architectural & Code Design choices, [GameCI with GitHub Actions](https://github.com/CodeSmile-0000011110110111/ProTiler/actions)
+Mar 2023: ['Playable' WebGL Prototype](https://play.unity.com/mg/other/protiler-prealpha-230323-runtime-demo)
+Feb 2023: Proof of Concept
 
-- Working on the 4th and final iteration - 100% test coverage
-- Before that were - since February 2023 - a proof of concept work, a prototype demo, an early implementation being overhauled now, and a move in April 2023 ...
-- The two years before ProTiler, I worked on a ton of tools, concepts, prototypes with modern Unity tech in an attempt of coming up with the one tool I was confident that a) I'd still be happy working on it years from now and b) it would fill a niche on the Asset Store.
+The two years before ProTiler, I worked on a ton of tools, concepts, prototypes with modern Unity tech in an attempt of coming up with the one tool I was confident that a) I'd still be happy working on it years from now and b) it would fill a niche on the Asset Store.
 
-ETA: current plan is to release the 'early access' version in summer 2023 and start selling it near the end of 2023.
+# ProTiler ETA
+
+Plan is to release a 'early access' version in summer 2023 on the store for free. 
+Then start selling it near the end of 2023.
+
+# ProTiler Requirements
+
+ProTiler will require Unity 2021.2.0f1 as a minimum. This is due to Unity's Overlay GUI and UIKit features, as well as C# 9 support. 
+
+I don't think there is merit in supporting earlier versions with additional effort since by 2024 any Unity 2020 versions are going to be rather outdated (and not supported anymore). I'd rather spend my time on features. Also, I don't want to litter my codebase with #if UNITY_VERSION_SUCH_AND_SUCH_OR_EARLIER at this point already.
+
+ProTiler's development target is currently Unity 2023.1 (beta) since I want to stay ahead of the curve. Automated GameCI tests & builds ensure compatibility all the way down to Unity 2021.2.0f1.
 
 # Demos, Documentation & Planning
 There's not much here yet but in the meantime I have a couple documents online if you want to peek inside my brain (goals, strategies, architecture, etc):
